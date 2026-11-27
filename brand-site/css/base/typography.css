@@ -1,0 +1,10 @@
+/* Type scale (sizes use container units so they scale with the page column) */
+.xl { font-size: min(11cqi, 150px); line-height: .92; letter-spacing: -.04em; font-weight: 700; }
+h2  { font-size: min(5cqi, 64px); line-height: 1; letter-spacing: -.03em; font-weight: 700; }
+h3  { font-size: 20px; letter-spacing: -.01em; }
+p   { color: var(--g6); max-width: 46ch; }
+small {
+  display: block; font-size: 11px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .06em; color: var(--g6);
+}
+.cap { display: flex; justify-content: space-between; margin-top: 12px; font-weight: 500; color: var(--ink); }
