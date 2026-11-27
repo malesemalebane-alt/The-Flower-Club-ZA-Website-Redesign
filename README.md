@@ -1,55 +1,86 @@
-# BRAND: E-commerce Wireframes
+# BRAND: E-commerce Wireframes (multi-page site)
 
-Clickable, low-fidelity wireframes for a clothing brand that sells **T-shirts, cardigans, hoodies and crop tops**. Built as a single self-contained HTML file with desktop and mobile layouts, light and dark themes, and linked pages.
+Clickable wireframes for a clothing brand that sells **T-shirts, cardigans, hoodies and crop tops**. Ten separate HTML pages share one modular stylesheet and a set of small scripts. Plain HTML, CSS and JavaScript: no build step, no frameworks, and it runs straight from the folder (no server needed).
 
-- **Live page:** https://claude.ai/artifact/DgRPVJyFSkgCH2LiUejRDq
-- **File:** `clothing-brand-wireframes.html` (no build step, no dependencies beyond the Inter web font, which falls back to Helvetica/Arial)
-- **Status:** Wireframes only. Copy, prices ("R 000") and images are placeholders, and nothing is connected to a real store, payment provider or database.
+## Project structure
 
-## Screens
+```
+.
+├── index.html                 Homepage
+├── shop.html                  Shop (filters by ?type= and ?q=)
+├── categories.html            Browse by product type
+├── product.html               Product details
+├── cart.html                  Shopping cart
+├── checkout.html              Checkout
+├── order-confirmation.html    Order confirmation
+├── about.html                 About us
+├── contact.html               Contact
+├── account.html               Sign in / register / order history
+│
+├── css/
+│   ├── main.css               Entry point: imports everything below, in order
+│   ├── base/
+│   │   ├── tokens.css         Colours, corner radius, glass variables (light theme)
+│   │   ├── reset.css          Reset + element defaults
+│   │   └── typography.css     Type scale
+│   ├── layout/
+│   │   ├── page.css           1280px page column + background glows
+│   │   └── grid.css           12-column grid, sections, .col-1 to .col-12
+│   ├── components/
+│   │   ├── nav.css            Announcement bar, floating nav, count badges
+│   │   ├── buttons.css        Buttons and chips
+│   │   ├── forms.css          Inputs, selects, newsletter row
+│   │   ├── cards.css          Image placeholders, product cards, badges, hearts
+│   │   ├── footer.css         Footer and oversized wordmark
+│   │   ├── blocks.css         Panels, summary, list rows, timeline, table, details
+│   │   ├── glass.css          Shared frosted-glass surface (20px corners)
+│   │   ├── states.css         Hover / selected / active (gold accents)
+│   │   └── overlays.css       Menu overlay, size-guide modal, search panel, theme toggle
+│   ├── pages/
+│   │   └── home.css           Hero and lookbook hotspots
+│   ├── themes/
+│   │   └── dark.css           Dark theme (Deep Forest Black / Forest Green / Gold)
+│   └── responsive.css         Container-query breakpoints (tablet and mobile)
+│
+├── js/                        Plain scripts, loaded in this order by every page
+│   ├── utils.js               $ / $$, safe localStorage, icons, current page and ?type=
+│   ├── overlays.js            Menu, size guide, search panel (defines ovx())
+│   ├── theme.js               Light / dark toggle, remembered
+│   ├── wishlist.js            Hearts, wishlist counts, saved in localStorage
+│   ├── nav.js                 Highlights the current nav link
+│   ├── shop.js                Shop filtering by ?type= and ?q=, in-stock toggle
+│   ├── product.js             Size and colour selection, size assistant
+│   └── main.js                Clickable cards/panels, newsletter and contact feedback, hotspots
+│
+└── README.md
+```
 
-| # | Screen | Route | Purpose |
-|---|--------|-------|---------|
-| 01 | Homepage | `#home` | Brand intro, shop-by-type tiles, featured collections, interactive lookbook, shop by mood |
-| 02 | Shop | `#shop` | All clothing with search, filters, sorting, wishlist hearts and stock badges |
-| 03 | Categories | `#categories` | Browse by type: T-shirts, Cardigans, Hoodies, Crop tops |
-| 04 | Product details | `#product` | Gallery, colour and size selection, stock level, size guide, size assistant, complete the look |
-| 05 | Shopping cart | `#cart` | Line items, quantity, move to wishlist, promo code, order summary |
-| 06 | Checkout | `#checkout` | Contact, delivery, payment fields, order summary |
-| 07 | Order confirmation | `#confirm` | Confirmation, order tracking timeline, guest-to-account prompt |
-| 08 | About us | `#about` | Brand story and values |
-| 09 | Contact | `#contact` | Enquiry form, support details, FAQ, quick order tracking |
-| 10 | Account | `#account` | Sign in, create account, order history, tracking, wishlist |
+## Run it
 
-Extras: full-screen menu overlay, size guide modal and a search panel.
+Open `index.html` in a browser. To serve it locally instead, run `python3 -m http.server` in this folder and open http://localhost:8000. To publish it, upload the folder to any static host.
 
-## How to use it
+## How the pages link together
 
-1. Open the page (or open the `.html` file in any modern browser).
-2. Use the **tabs** at the top to jump between screens, or navigate with the site's own nav, buttons and links.
-3. Use **Desktop / Mobile** in the top bar to switch layout width. On a phone the mobile layout applies automatically.
-4. Use the **sun/moon button** to toggle dark mode.
+- Every nav, footer, menu and button link is a normal link between the `.html` files.
+- Product type links use a query string: `shop.html?type=Hoodies` (also `T-shirts`, `Cardigans`, `Crop tops`). `shop.html?q=tee` filters by search text.
+- Product cards and category panels are clickable (`data-href`) and open the product page or the filtered shop.
+- Flow: Shop, then Product, then Add to bag (Cart), then Checkout, then Pay now (Order confirmation), then Track order (Account).
 
-## Features covered
+## Features
 
-- Product search (panel with quick-search chips)
-- Size and colour selection, stock availability, size guide, size assistant
-- Filtering and sorting, filtered by product type
-- Wishlist (hearts persist across screens, with a live count in the nav)
-- Shopping cart, checkout with payment provider placeholder fields, order tracking
-- Customer registration and sign in
-- Newsletter subscription (footer)
-- Mobile navigation (menu overlay)
-- Interactive lookbook, shop by mood, outfit builder ("Complete the look") and visual product discovery as sections within pages
+- Product search panel, filtering by type, in-stock toggle, wishlist, shopping cart
+- Size and colour selection, stock availability, size guide modal, size assistant
+- Checkout with payment-provider placeholder fields, order tracking timelines
+- Sign in and create account layouts, order history
+- Newsletter subscription (footer), full-screen menu, mobile navigation
+- Interactive lookbook, shop by mood, "Complete the look" (outfit builder), visual product discovery as page sections
+- Dark mode (button at the bottom right), remembered between pages
+
+State saved in the browser (`localStorage`): wishlist items and the chosen theme.
 
 ## Design system
 
-**Layout:** minimalist e-commerce, 12-column grid with asymmetrical image layouts, oversized headlines, large photography placeholders.
-**Typography:** Inter (Helvetica/Arial fallback).
-**Style:** glassmorphism, with frosted translucent panels, background blur and 20px corners, over soft colour glows.
-**Icons:** inline SVG line icons (search, heart, account, bag, truck, returns, ruler, lock, and so on).
-
-### Colour palette (60 / 30 / 10)
+Minimalist e-commerce, 12-column grid, asymmetrical image layouts, oversized headlines, Inter (Helvetica/Arial fallback), glassmorphism with 20px corners, inline SVG icons.
 
 | Role | Light mode | Dark mode |
 |------|-----------|-----------|
@@ -57,35 +88,29 @@ Extras: full-screen menu overlay, size guide modal and a search panel.
 | 30% navigation, text, cards, footer, secondary sections | Forest Green `#30483A` | Forest Green `#30483A` |
 | 10% accent: buttons, icons, sale labels, active states | Muted Gold `#C69B50` | Muted Gold `#C69B50` |
 
-## Behaviour notes
+## Where to change things
 
-- Routing uses URL hashes (`#shop`, `#cart`, and so on), so screens can be linked to directly and the back button works.
-- Picking T-shirts, Cardigans, Hoodies or Crop tops (nav, menu, footer, category panels, search chips) opens the shop filtered to that type.
-- Any product card opens the product page. Add to bag goes to the cart, Checkout goes to checkout, Pay now goes to confirmation.
-- Hotspots, the size assistant, the payment fields and sign in are visual placeholders only.
+| To change | Edit |
+|-----------|------|
+| Colours (light) | `css/base/tokens.css` |
+| Colours (dark) | `css/themes/dark.css` |
+| Glass strength and corner radius | `--glass`, `--gb`, `--r` in `css/base/tokens.css`; surface list in `css/components/glass.css` |
+| A component's look | Its file in `css/components/` |
+| Mobile and tablet layout | `css/responsive.css` |
+| Page content | The matching `.html` file |
+| Nav, footer, menu overlay | Repeated in every page: search for `class="nv"`, `class="ft"`, `id="ov"` and edit each file |
+| Product list | The cards in `shop.html` (each has `data-type` and `data-name`) |
+| Behaviour | The matching file in `js/` |
 
-## Editing the file
+Stylesheet load order matters: `glass.css` comes after the components it restyles, `states.css` after glass, `dark.css` after everything it overrides, `responsive.css` last. `main.css` lists them in that order.
 
-Everything is in one HTML file.
-
-| To change | Look for |
-|-----------|----------|
-| Colours (light/dark) | `:root{...}` and `:root[data-theme=dark]{...}` CSS variables |
-| Product range and names | the `PR` array and `CATS` array in the script |
-| Product badges (Sale, New, Low stock) | the `BG` object |
-| Screen content | the `D` object (one entry per screen) |
-| Glass effect | `--glass`, `--gb`, `--r` (corner radius) variables |
-| Icons | the `IC` object |
+Classes `.tile`, `.wc` and `.dd` have no CSS on purpose; they are hooks used by `js/shop.js` and `js/wishlist.js`.
 
 ## Known limitations
 
-- Men's and women's sections were replaced by the four product types, so there are no gendered pages.
-- Pages were checked in code but not exhaustively tested across all browsers and device sizes. Expect some visual tweaks.
+- All copy, prices ("R 000") and images are placeholders. Nothing connects to a real store, payment provider or database.
+- Sort and price filters in the shop are visual only. Sign in, the size assistant, promo codes and lookbook hotspots are placeholders.
+- The nav and footer are copied into each page, so a change to them means editing all ten files.
+- `main.css` uses `@import`, which is fine for a small site but is one request per file; bundle the CSS for production.
 - Between 700px and 1000px wide, the nav hides its text links and relies on the Menu button.
-- The Figma version was not completed. An empty Figma file was created (`Clothing Brand – E-commerce Wireframes`), but the Figma connection hit its plan limit before any frames were drawn.
-
-## Next steps
-
-- Choose a final visual direction (Editorial Luxury, Streetwear/Brutalist or Contemporary Minimalism) and replace the grey image placeholders with photography.
-- Recreate the screens in Figma once tool access is available, or import them from the HTML.
-- Replace the placeholder brand name, prices and copy.
+- Checked in code (links, IDs, scripts, CSS structure) but not exhaustively tested across browsers and devices.
