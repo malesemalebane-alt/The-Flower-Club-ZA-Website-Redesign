@@ -1,0 +1,29 @@
+/* Responsive rules use container queries on .dev, so they respond to the page column width. */
+
+/* Tablet: nav text links collapse into the Menu button */
+@container (max-width: 1000px) {
+  .nl a:not(.bk) { display: none; }
+}
+
+/* Mobile */
+@container (max-width: 700px) {
+  .g   { grid-template-columns: 1fr; gap: 16px; padding: 0 16px; }
+  .g > * { grid-column: 1 / -1 !important; padding-top: 0 !important; }   /* stack columns, drop desktop offsets */
+  .sec { padding: 48px 0; }
+
+  .nv  { height: 56px; margin: 8px 12px 0; padding: 0 16px; }
+  .nr  { gap: 12px; }
+  .nr a { width: 26px; }
+  .wm  { font-size: 18px; }
+
+  .hero { margin: 8px 12px 0; }
+  .hero .tx { left: 16px; bottom: 24px; padding: 20px; }
+
+  .pg  { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .pg > * { grid-column: auto !important; }
+  .tl  { grid-template-columns: 1fr 1fr; }
+  .nf  { flex-direction: column; gap: 8px; }
+  .im.tall { height: 420px !important; }
+  .ov  { padding: 24px 16px; }
+  .dsk { display: none; }                /* desktop-only (e.g. shop filter sidebar) */
+}

@@ -1,0 +1,20 @@
+/* Footer: forest green, newsletter, link columns, oversized wordmark */
+.ft {
+  padding: 64px 0 0; overflow: hidden;
+  background: var(--forest); color: var(--ivory);
+  border-radius: var(--r) var(--r) 0 0;
+}
+.ft p, .ft small { color: color-mix(in srgb, var(--ivory) 65%, var(--forest)); }
+.ft .bt { background: var(--ivory); color: var(--forest); }
+.ft input:not([type=checkbox]) {
+  background: color-mix(in srgb, var(--ivory) 10%, transparent);
+  border-color: color-mix(in srgb, var(--ivory) 25%, transparent);
+  color: var(--ivory);
+}
+.ft .big {
+  margin: 40px 0 -4cqi 40px; white-space: nowrap;
+  font-size: min(28cqi, 380px); font-weight: 700; letter-spacing: -.04em; line-height: .8;
+  color: color-mix(in srgb, var(--ivory) 14%, var(--forest));
+}
+.lk { display: grid; gap: 8px; }
+.lk small { margin-bottom: 4px; }
