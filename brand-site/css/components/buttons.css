@@ -1,0 +1,14 @@
+/* Buttons and chips */
+.bt {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 16px 32px; background: var(--ink); color: var(--paper);
+  border: 1px solid var(--ink); border-radius: var(--r);
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
+}
+.bt.o    { background: transparent; color: var(--ink); }                       /* outline / secondary */
+.bt.gold { background: var(--gold); border-color: var(--gold); color: var(--forest); }  /* add to bag */
+.bt.w    { display: flex; width: 100%; }
+
+/* Size and option chips */
+.chip { min-width: 56px; height: 48px; padding: 0 12px; border: 1px solid var(--g3); background: none; font-weight: 500; }
+.chip:disabled { opacity: .35; text-decoration: line-through; cursor: not-allowed; }

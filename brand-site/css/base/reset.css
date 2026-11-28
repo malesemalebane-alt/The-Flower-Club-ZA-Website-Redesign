@@ -1,0 +1,13 @@
+/* Reset and element defaults */
+*    { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 100px; }  /* keeps #anchors clear of the sticky nav */
+body {
+  font: 14px/1.4 Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+a      { color: inherit; text-decoration: none; cursor: pointer; }
+button { font: inherit; color: inherit; cursor: pointer; }
+hr     { border: 0; border-top: 1px solid var(--g2); width: 100%; }
+[hidden] { display: none !important; }

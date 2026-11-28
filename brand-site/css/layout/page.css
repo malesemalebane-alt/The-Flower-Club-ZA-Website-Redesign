@@ -1,0 +1,15 @@
+/* Page column: fills the browser window (also the container-query context) + soft colour glows */
+.dev {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--paper);
+  background-size: 100% 1700px;
+  background-repeat: repeat-y;
+  background-image:
+    radial-gradient(560px circle at 6%  320px,  color-mix(in srgb, var(--forest) 34%, transparent), transparent 70%),
+    radial-gradient(480px circle at 94% 640px,  color-mix(in srgb, var(--gold)   42%, transparent), transparent 70%),
+    radial-gradient(620px circle at 12% 1100px, color-mix(in srgb, var(--gold)   30%, transparent), transparent 70%),
+    radial-gradient(600px circle at 90% 1450px, color-mix(in srgb, var(--forest) 30%, transparent), transparent 70%);
+}

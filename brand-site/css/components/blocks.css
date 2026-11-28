@@ -1,0 +1,23 @@
+/* Small reusable blocks */
+.ic  { vertical-align: -3px; flex: none; }                      /* inline SVG icons */
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.row a { display: inline-flex; gap: 4px; align-items: center; }
+.sp  { display: flex; justify-content: space-between; }
+
+.box { display: grid; gap: 16px; padding: 24px; }                                   /* bordered panel */
+.sum { display: grid; gap: 12px; align-content: start; padding: 24px; }             /* order summary */
+.nt  { display: inline-block; margin-bottom: 16px; padding: 4px 8px; border: 1px dashed var(--g4); border-radius: var(--r); color: var(--g6); font-size: 11px; }  /* feature note */
+
+.li  { display: grid; grid-template-columns: 80px 1fr auto; gap: 16px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--g2); }  /* list row */
+
+/* Order tracking timeline */
+.tl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; font-size: 12px; }
+.tl div { border-top: 3px solid var(--g3); padding-top: 8px; }
+.tl .d  { border-color: var(--ink); font-weight: 600; }
+
+details { border-bottom: 1px solid var(--g2); padding: 16px 0; }
+summary { font-weight: 500; cursor: pointer; }
+
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: 14px 8px; border-bottom: 1px solid var(--g2); text-align: left; font-weight: 400; }
+th { font-size: 11px; text-transform: uppercase; color: var(--g6); }

@@ -1,0 +1,25 @@
+/* Design tokens. Palette: 60% ivory / 30% forest green / 10% gold (dark mode: see themes/dark.css) */
+:root {
+  /* Palette */
+  --forest: #30483A;
+  --ivory:  #F5F3EC;
+  --gold:   #C69B50;
+  --night:  #101813;
+
+  /* Semantic colours (light theme) */
+  --ink:   var(--forest);   /* text, nav, footer */
+  --paper: var(--ivory);    /* main background */
+  --g1: color-mix(in srgb, var(--forest) 5%,  var(--ivory));
+  --g2: color-mix(in srgb, var(--forest) 10%, var(--ivory));
+  --g3: color-mix(in srgb, var(--forest) 24%, var(--ivory));
+  --g4: color-mix(in srgb, var(--forest) 50%, var(--ivory));
+  --g6: color-mix(in srgb, var(--forest) 78%, var(--ivory));
+  --bg: color-mix(in srgb, var(--forest) 14%, var(--ivory));  /* page behind the 1280px column */
+
+  /* Glass surfaces */
+  --r: 20px;                                                  /* corner radius */
+  --glass: color-mix(in srgb, var(--paper) 42%, transparent);
+  --gb:    color-mix(in srgb, var(--ink) 14%, transparent);   /* glass border */
+
+  color-scheme: light;
+}
