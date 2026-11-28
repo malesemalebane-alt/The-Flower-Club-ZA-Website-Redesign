@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Checkout — BRAND</title>
+  <meta name="description" content="BRAND wireframe: Checkout">
+  <!-- Apply the saved theme before first paint (avoids a flash) -->
+  <script>try{var t=JSON.parse(localStorage.getItem('theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="dev">
+    <!-- Announcement bar -->
+    <div class="ann"><svg class='ic' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='5' y='11' width='14' height='10' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/></svg> Secure checkout</div>
+    <!-- Navigation -->
+    <header class="nv">
+      <div class="nl"><a href="cart.html" class="bk">← Back to bag</a></div>
+      <a href="index.html" class="wm">BRAND</a>
+      <div class="nr"><span>Help</span></div>
+    </header>
+    <div class="g" style="padding-top:40px">
+      <div class="row col-12" style="color:var(--g6)"><b style="color:var(--ink)">1 Information</b> — 2 Delivery — 3 Payment</div>
+    </div>
+    <div class="g" style="margin:32px 0 80px;align-items:start">
+      <div class="col-7" style="display:grid;gap:20px">
+        <h3>Contact</h3>
+        <label class="f" style=""><small>Email</small><input placeholder="you@email.com"></label><label class="row"><input type="checkbox" style="width:18px;height:18px"> Email me news and offers</label>
+        <h3 style="margin-top:16px">Delivery address</h3>
+        <div class="row"><label class="f" style="flex:1"><small>First name</small><input placeholder=""></label><label class="f" style="flex:1"><small>Last name</small><input placeholder=""></label></div>
+        <label class="f" style=""><small>Address</small><input placeholder=""></label>
+        <div class="row"><label class="f" style="flex:1"><small>City</small><input placeholder=""></label><label class="f" style="flex:1"><small>Postal code</small><input placeholder=""></label></div>
+        <h3 style="margin-top:16px">Delivery method</h3>
+        <label class="box" style="grid-auto-flow:column;justify-content:start"><input type="radio" name="dm" style="width:18px;height:18px" checked><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 6h11v10H2zM13 10h4l3 3v3h-7'/><circle cx='7' cy='17.5' r='1.8'/><circle cx='16.5' cy='17.5' r='1.8'/></svg> Standard · 3–5 days · R 000</label><label class="box" style="grid-auto-flow:column;justify-content:start"><input type="radio" name="dm" style="width:18px;height:18px" ><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 6h11v10H2zM13 10h4l3 3v3h-7'/><circle cx='7' cy='17.5' r='1.8'/><circle cx='16.5' cy='17.5' r='1.8'/></svg> Express · 1–2 days · R 000</label>
+        <h3 style="margin-top:16px">Payment</h3>
+        <div class="row"><button class="chip on"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='2.5' y='5' width='19' height='14' rx='2'/><path d='M2.5 10h19'/></svg> Card</button><button class="chip ">PayPal</button><button class="chip ">Apple Pay</button></div>
+        <div class="box">
+          <label class="f" style=""><small>Card number</small><input placeholder="0000 0000 0000 0000"></label>
+          <div class="row"><label class="f" style="flex:1"><small>Expiry</small><input placeholder="MM / YY"></label><label class="f" style="flex:1"><small>CVC</small><input placeholder="000"></label></div>
+          <small><svg class='ic' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='5' y='11' width='14' height='10' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/></svg> Payment provider embedded fields</small>
+        </div>
+        <a class="bt w" href="order-confirmation.html"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='5' y='11' width='14' height='10' rx='2'/><path d='M8 11V8a4 4 0 0 1 8 0v3'/></svg> Pay now · R 000</a>
+      </div>
+      <aside class="sum col-5">
+        <div class="li" style="grid-template-columns:64px 1fr auto">
+          <div class="im" style="height:84px"><img src="images/products/oversized-hoodie.jpg" alt="Oversized Hoodie" loading="lazy" onerror="this.remove()"></div>
+          <span>Item 1<br><small>M · Qty 1</small></span><span>R 000</span>
+        </div>
+        <div class="li" style="grid-template-columns:64px 1fr auto">
+          <div class="im" style="height:84px"><img src="images/products/boxy-tee.jpg" alt="Boxy Tee" loading="lazy" onerror="this.remove()"></div>
+          <span>Item 2<br><small>M · Qty 1</small></span><span>R 000</span>
+        </div>
+        <div class="sp"><span>Subtotal</span><span>R 000</span></div>
+        <div class="sp"><span>Delivery</span><span>R 000</span></div>
+        <hr>
+        <div class="sp"><b>Total</b><b>R 000</b></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Full-screen menu -->
+  <div class="ov" id="ov">
+    <button onclick="ovx('ov',0)" aria-label="Close menu"><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><path d='M5 5l14 14M19 5 5 19'/></svg></button>
+    <div style="padding-top:56px"><a href="index.html">Home</a><a href="shop.html">Shop all</a><a href="shop.html?type=T-shirts">T-shirts</a><a href="shop.html?type=Cardigans">Cardigans</a><a href="shop.html?type=Hoodies">Hoodies</a><a href="shop.html?type=Crop%20tops">Crop tops</a><a href="index.html#lookbook" onclick="ovx('ov',0)">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="account.html#wishlist" onclick="ovx('ov',0)">Wishlist (<span class="wc">0</span>)</a><a href="account.html">Account</a><a href="cart.html">Bag (2)</a></div>
+  </div>
+  <!-- Size guide modal -->
+  <div class="ov" id="sg" style="background:rgba(0,0,0,.6)">
+    <div class="md">
+      <div class="sp">
+        <h3>Size guide</h3>
+        <button style="position:static;border:0;color:inherit" onclick="ovx('sg',0)" aria-label="Close size guide"><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><path d='M5 5l14 14M19 5 5 19'/></svg></button>
+      </div>
+      <table>
+        <tr>
+          <th>Size</th>
+          <th>Chest</th>
+          <th>Waist</th>
+          <th>Hip</th>
+        </tr>
+        <tr>
+          <td>XS</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>S</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>M</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+      </table>
+      <p>How to measure: diagram + 3 short steps.</p>
+    </div>
+  </div>
+  <!-- Search panel -->
+  <div class="box sbar" id="sbar">
+    <input placeholder="Search tees, cardigans, hoodies…" aria-label="Search">
+    <div class="row"><button class="chip">T-shirts</button><button class="chip">Cardigans</button><button class="chip">Hoodies</button><button class="chip">Crop tops</button></div>
+    <button class="bt">Search</button>
+  </div>
+  <!-- Dark mode toggle -->
+  <button class="th" id="theme" aria-label="Toggle dark mode"></button>
+  <script src="js/utils.js"></script>
+  <script src="js/overlays.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/product.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

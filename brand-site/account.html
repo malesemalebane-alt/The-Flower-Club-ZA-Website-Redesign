@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Account — BRAND</title>
+  <meta name="description" content="BRAND wireframe: Account">
+  <!-- Apply the saved theme before first paint (avoids a flash) -->
+  <script>try{var t=JSON.parse(localStorage.getItem('theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="dev">
+    <!-- Announcement bar -->
+    <div class="ann"><svg class='ic' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 6h11v10H2zM13 10h4l3 3v3h-7'/><circle cx='7' cy='17.5' r='1.8'/><circle cx='16.5' cy='17.5' r='1.8'/></svg> Free delivery over R 000 · 30-day returns</div>
+    <!-- Navigation -->
+    <header class="nv">
+      <div class="nl"><button class="mn" onclick="ovx('ov',1)"><i></i>Menu</button><a href="shop.html" data-r="shop" data-cat="">Shop</a><a href="shop.html?type=T-shirts" data-r="shop" data-cat="T-shirts">T-shirts</a><a href="shop.html?type=Cardigans" data-r="shop" data-cat="Cardigans">Cardigans</a><a href="shop.html?type=Hoodies" data-r="shop" data-cat="Hoodies">Hoodies</a><a href="shop.html?type=Crop%20tops" data-r="shop" data-cat="Crop tops">Crop tops</a></div>
+      <a href="index.html" class="wm">BRAND</a>
+      <div class="nr"><a href="shop.html" data-search aria-label="Search"><svg class='ic' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.5-3.5'/></svg></a><a href="account.html#wishlist" aria-label="Wishlist"><svg class='ic' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 20.5 4.2 12.8A5 5 0 0 1 11.3 5.7L12 6.4l.7-.7a5 5 0 0 1 7.1 7.1z'/></svg><span class="cnt wc">0</span></a><a href="account.html" data-r="account" aria-label="Account"><svg class='ic' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='12' cy='8' r='4'/><path d='M4 21a8 8 0 0 1 16 0'/></svg></a><a href="cart.html" data-r="cart" aria-label="Bag"><svg class='ic' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M5 8h14l-1 12H6z'/><path d='M9 8V6a3 3 0 0 1 6 0v2'/></svg><span class="cnt">2</span></a></div>
+    </header>
+    <div class="g" style="padding-top:64px">
+      <h1 class="xl col-12">ACCOUNT</h1>
+    </div>
+    <div class="g" style="margin:40px 0 64px;align-items:start">
+      <div class="box col-6">
+        <h3>Sign in</h3>
+        <label class="f" style=""><small>Email</small><input placeholder=""></label><label class="f" style=""><small>Password</small><input placeholder=""></label><a style="text-decoration:underline">Forgot password?</a><a class="bt w" href="account.html#orders">Sign in</a>
+      </div>
+      <div class="box col-6">
+        <h3>Create account</h3>
+        <div class="row"><label class="f" style="flex:1"><small>First name</small><input placeholder=""></label><label class="f" style="flex:1"><small>Last name</small><input placeholder=""></label></div>
+        <label class="f" style=""><small>Email</small><input placeholder=""></label><label class="f" style=""><small>Password</small><input placeholder=""></label><label class="row"><input type="checkbox" style="width:18px;height:18px"> Subscribe to the newsletter</label><a class="bt w" href="account.html#orders">Create account</a>
+      </div>
+    </div>
+    <!-- Section: Order history -->
+    <section class="sec alt" id="orders">
+      <div class="g">
+        <div class="col-12"><span class="nt">Signed-in dashboard</span></div>
+        <nav class="col-3" style="display:grid;gap:12px"><b><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 8l9-5 9 5v8l-9 5-9-5z'/><path d='m3 8 9 5 9-5M12 13v8'/></svg> Orders</b><span><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 20.5 4.2 12.8A5 5 0 0 1 11.3 5.7L12 6.4l.7-.7a5 5 0 0 1 7.1 7.1z'/></svg> Wishlist</span><span><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z'/><circle cx='12' cy='10' r='2.5'/></svg> Addresses</span><span><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='12' cy='8' r='4'/><path d='M4 21a8 8 0 0 1 16 0'/></svg> Details</span><span>Sign out</span></nav>
+        <div class="col-9">
+          <h3 style="margin-bottom:16px">Order history</h3>
+          <table>
+            <tr>
+              <th>Order</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Total</th>
+              <th></th>
+            </tr>
+            <tr>
+              <td>#000002</td>
+              <td>00 Month</td>
+              <td>Shipped</td>
+              <td>R 000</td>
+              <td><a style="text-decoration:underline">Track</a></td>
+            </tr>
+            <tr>
+              <td>#000001</td>
+              <td>00 Month</td>
+              <td>Delivered</td>
+              <td>R 000</td>
+              <td><a style="text-decoration:underline">Track</a></td>
+            </tr>
+          </table>
+          <div class="tl" style="margin-top:24px">
+            <div class="d"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='m5 12.5 4.5 4.5L19 7.5'/></svg> Confirmed</div>
+            <div class="d"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 8l9-5 9 5v8l-9 5-9-5z'/><path d='m3 8 9 5 9-5M12 13v8'/></svg> Packed</div>
+            <div class="d"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 6h11v10H2zM13 10h4l3 3v3h-7'/><circle cx='7' cy='17.5' r='1.8'/><circle cx='16.5' cy='17.5' r='1.8'/></svg> Shipped</div>
+            <div><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M4 11 12 4l8 7v9H4z'/></svg> Delivered</div>
+          </div>
+          <h3 id="wishlist" style="margin:40px 0 16px">Wishlist</h3>
+          <div class="pg" style="grid-template-columns:repeat(3,1fr)">
+            <div class="cd" data-href="product.html" style="">
+              <div class="im" style="height:260px"><button class="ht" data-n="Zip Hoodie" aria-label="Add to wishlist"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 20.5 4.2 12.8A5 5 0 0 1 11.3 5.7L12 6.4l.7-.7a5 5 0 0 1 7.1 7.1z'/></svg></button><span>products/zip-hoodie.jpg</span><img src="images/products/zip-hoodie.jpg" alt="Zip Hoodie" loading="lazy" onerror="this.remove()"></div>
+              <div class="ci">
+                <div>
+                  <b>Zip Hoodie</b>
+                  <div class="sw"><u></u><u></u><u></u></div>
+                </div>
+                <span>R 000</span>
+              </div>
+            </div>
+            <div class="cd" data-href="product.html" style="">
+              <div class="im" style="height:260px"><button class="ht" data-n="Boxy Tee" aria-label="Add to wishlist"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 20.5 4.2 12.8A5 5 0 0 1 11.3 5.7L12 6.4l.7-.7a5 5 0 0 1 7.1 7.1z'/></svg></button><span>products/boxy-tee.jpg</span><img src="images/products/boxy-tee.jpg" alt="Boxy Tee" loading="lazy" onerror="this.remove()"></div>
+              <div class="ci">
+                <div>
+                  <b>Boxy Tee</b>
+                  <div class="sw"><u></u><u></u><u></u></div>
+                </div>
+                <span>R 000</span>
+              </div>
+            </div>
+            <div class="cd" data-href="product.html" style="">
+              <div class="im" style="height:260px"><button class="ht" data-n="Ribbed Crop" aria-label="Add to wishlist"><svg class='ic' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 20.5 4.2 12.8A5 5 0 0 1 11.3 5.7L12 6.4l.7-.7a5 5 0 0 1 7.1 7.1z'/></svg></button><span>products/ribbed-crop.jpg</span><img src="images/products/ribbed-crop.jpg" alt="Ribbed Crop" loading="lazy" onerror="this.remove()"></div>
+              <div class="ci">
+                <div>
+                  <b>Ribbed Crop</b>
+                  <div class="sw"><u></u><u></u><u></u></div>
+                </div>
+                <span>R 000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="ft">
+      <div class="g">
+        <div class="col-6">
+          <h2>Stay in<br>the loop.</h2>
+          <div class="nf"><input placeholder="Email address" aria-label="Email"><button class="bt ">Subscribe</button></div>
+          <p style="margin-top:12px">Newsletter subscription · drops, lookbooks, early access</p>
+        </div>
+        <div class="col-2"></div>
+        <div class="col-2">
+          <div class="lk"><small>Shop</small><a href="shop.html" data-cat="">All clothing</a><a href="shop.html?type=T-shirts" data-cat="T-shirts">T-shirts</a><a href="shop.html?type=Cardigans" data-cat="Cardigans">Cardigans</a><a href="shop.html?type=Hoodies" data-cat="Hoodies">Hoodies</a><a href="shop.html?type=Crop%20tops" data-cat="Crop tops">Crop tops</a></div>
+        </div>
+        <div class="col-2">
+          <div class="lk"><small>Help</small><a href="contact.html">Contact</a><a href="account.html">Track order</a><a href="product.html">Size guide</a><a href="contact.html">Returns</a></div>
+        </div>
+        <div class="col-2">
+          <div class="lk"><small>Brand</small><a href="about.html">About</a><a href="index.html">Lookbook</a><a href="about.html">Journal</a></div>
+        </div>
+      </div>
+      <div class="big">BRAND</div>
+    </footer>
+  </main>
+
+  <!-- Full-screen menu -->
+  <div class="ov" id="ov">
+    <button onclick="ovx('ov',0)" aria-label="Close menu"><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><path d='M5 5l14 14M19 5 5 19'/></svg></button>
+    <div style="padding-top:56px"><a href="index.html">Home</a><a href="shop.html">Shop all</a><a href="shop.html?type=T-shirts">T-shirts</a><a href="shop.html?type=Cardigans">Cardigans</a><a href="shop.html?type=Hoodies">Hoodies</a><a href="shop.html?type=Crop%20tops">Crop tops</a><a href="index.html#lookbook" onclick="ovx('ov',0)">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="account.html#wishlist" onclick="ovx('ov',0)">Wishlist (<span class="wc">0</span>)</a><a href="account.html">Account</a><a href="cart.html">Bag (2)</a></div>
+  </div>
+  <!-- Size guide modal -->
+  <div class="ov" id="sg" style="background:rgba(0,0,0,.6)">
+    <div class="md">
+      <div class="sp">
+        <h3>Size guide</h3>
+        <button style="position:static;border:0;color:inherit" onclick="ovx('sg',0)" aria-label="Close size guide"><svg class='ic' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><path d='M5 5l14 14M19 5 5 19'/></svg></button>
+      </div>
+      <table>
+        <tr>
+          <th>Size</th>
+          <th>Chest</th>
+          <th>Waist</th>
+          <th>Hip</th>
+        </tr>
+        <tr>
+          <td>XS</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>S</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>M</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+        <tr>
+          <td>L</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+          <td>00 cm</td>
+        </tr>
+      </table>
+      <p>How to measure: diagram + 3 short steps.</p>
+    </div>
+  </div>
+  <!-- Search panel -->
+  <div class="box sbar" id="sbar">
+    <input placeholder="Search tees, cardigans, hoodies…" aria-label="Search">
+    <div class="row"><button class="chip">T-shirts</button><button class="chip">Cardigans</button><button class="chip">Hoodies</button><button class="chip">Crop tops</button></div>
+    <button class="bt">Search</button>
+  </div>
+  <!-- Dark mode toggle -->
+  <button class="th" id="theme" aria-label="Toggle dark mode"></button>
+  <script src="js/utils.js"></script>
+  <script src="js/overlays.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/product.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

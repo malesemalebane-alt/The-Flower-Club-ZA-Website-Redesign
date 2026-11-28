@@ -1,0 +1,14 @@
+/* Interactive states: hover, selected, active. Gold is the accent. */
+.bt:hover, .ft .bt:hover { background: var(--gold); border-color: var(--gold); color: var(--forest); }
+.chip.on      { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.chip:hover:not(:disabled), .ht:hover, .hs:hover { border-color: var(--gold); }
+.bd.sale      { background: var(--gold); border-color: var(--gold); color: var(--forest); }
+.ht.on .ic    { fill: var(--gold); stroke: var(--gold); }     /* saved to wishlist */
+.cd:hover .im { outline: 2px solid var(--gold); outline-offset: -2px; }
+
+/* Active / hovered nav link */
+.nv a:not(.wm):hover, .nv a.on {
+  text-decoration: underline; text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px; text-underline-offset: 8px;
+}
+.nr a.on::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 18px; height: 2px; margin-left: -9px; background: var(--gold); }
