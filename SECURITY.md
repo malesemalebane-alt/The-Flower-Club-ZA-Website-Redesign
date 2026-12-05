@@ -1,8 +1,5 @@
 # Security Policy: The Flower Club
 
-Last reviewed: 5 December 2026
-Scope: the single-file storefront (`index.html`) published at https://claude.ai/artifact/3DFUfE9wjYJwd8h6DuVBto
-
 ## Reporting a vulnerability
 
 If you find a security problem, please email **hello@theflowerclub.co.za** with the subject line "Security report".
